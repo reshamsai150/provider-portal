@@ -100,5 +100,5 @@ Errors always look like `{ "message": "...", "details": { "field": "reason" } }`
 ## Deliverables checklist
 
 - [x] Source code, README, `.env.example`, API collection
-- [ ] Screenshots (add to `docs/screenshots/`)
+- [x] Screenshots (`docs/screenshots/`)
 - [ ] 3–5 minute demo video
